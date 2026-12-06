@@ -1,0 +1,23 @@
+services:
+  app:
+    build: .
+    image: sentra:1.0.0
+    ports:
+      - "8080:5000"
+    environment:
+      HOST: 0.0.0.0
+      PORT: "5000"
+      BUILD_ID: compose-m07-rev2
+    depends_on:
+      - redis
+    networks:
+      - sentra-net
+
+  redis:
+    image: redis:7-alpine
+    networks:
+      - sentra-net
+
+networks:
+  sentra-net:
+    driver: bridge
