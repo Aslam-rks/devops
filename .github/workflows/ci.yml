@@ -44,8 +44,7 @@ jobs:
       - name: Lint dan unit test
         run: ./ci.sh lint test
 
-
-image:
+  image:
     needs: lint-test
     runs-on: ubuntu-24.04
     timeout-minutes: 15
