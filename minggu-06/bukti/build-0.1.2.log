@@ -1,0 +1,73 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.v1
+#1 transferring dockerfile: 210B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.11-slim
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 103B done
+#3 DONE 0.0s
+
+#4 [1/4] FROM docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+#4 resolve docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c 0.0s done
+#4 DONE 0.1s
+
+#5 [internal] load build context
+#5 transferring context: 6.25kB done
+#5 DONE 0.0s
+
+#6 [2/4] WORKDIR /app
+#6 CACHED
+
+#7 [3/4] COPY . .
+#7 DONE 0.1s
+
+#8 [4/4] RUN pip install --no-cache-dir -r requirements.txt
+#8 7.170 Collecting flask==3.0.3 (from -r requirements.txt (line 1))
+#8 7.355   Downloading flask-3.0.3-py3-none-any.whl.metadata (3.2 kB)
+#8 7.562 Collecting Werkzeug>=3.0.0 (from flask==3.0.3->-r requirements.txt (line 1))
+#8 7.580   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+#8 7.679 Collecting Jinja2>=3.1.2 (from flask==3.0.3->-r requirements.txt (line 1))
+#8 7.695   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#8 7.771 Collecting itsdangerous>=2.1.2 (from flask==3.0.3->-r requirements.txt (line 1))
+#8 7.787   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+#8 7.900 Collecting click>=8.1.3 (from flask==3.0.3->-r requirements.txt (line 1))
+#8 7.913   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#8 7.948 Collecting blinker>=1.6.2 (from flask==3.0.3->-r requirements.txt (line 1))
+#8 7.960   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+#8 8.223 Collecting MarkupSafe>=2.0 (from Jinja2>=3.1.2->flask==3.0.3->-r requirements.txt (line 1))
+#8 8.236   Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#8 8.273 Downloading flask-3.0.3-py3-none-any.whl (101 kB)
+#8 8.303    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 101.7/101.7 kB 4.4 MB/s eta 0:00:00
+#8 8.317 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+#8 8.338 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#8 8.385    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.2/126.2 kB 3.2 MB/s eta 0:00:00
+#8 8.403 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+#8 8.421 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#8 8.475    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.9/134.9 kB 2.8 MB/s eta 0:00:00
+#8 8.494 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+#8 8.569    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 228.7/228.7 kB 3.3 MB/s eta 0:00:00
+#8 8.587 Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#8 8.778 Installing collected packages: MarkupSafe, itsdangerous, click, blinker, Werkzeug, Jinja2, flask
+#8 9.869 Successfully installed Jinja2-3.1.6 MarkupSafe-3.0.4 Werkzeug-3.1.9 blinker-1.9.0 click-8.5.1 flask-3.0.3 itsdangerous-2.2.0
+#8 9.871 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#8 10.20 
+#8 10.20 [notice] A new release of pip is available: 24.0 -> 26.3
+#8 10.20 [notice] To update, run: pip install --upgrade pip
+#8 DONE 10.5s
+
+#9 exporting to image
+#9 exporting layers
+#9 exporting layers 1.9s done
+#9 exporting manifest sha256:87b1bc8b5beb9443a14213ec72a0fc64e41d87c4bbc87eef2ba3c5abb52fb150 0.0s done
+#9 exporting config sha256:002b71c1546f21745f1d1ec8dcf9e636c0adea85fd83c944db80b7d7290322f7 0.0s done
+#9 exporting attestation manifest sha256:200070390dfb9ad652d83e13ca29126276565bf50a54c8c3e6ff9dc3045e180b
+#9 exporting attestation manifest sha256:200070390dfb9ad652d83e13ca29126276565bf50a54c8c3e6ff9dc3045e180b 0.0s done
+#9 exporting manifest list sha256:60a60d8865e83656775a78677a50d5a4107a40e18224ad51f3639a74ddf19f10 0.0s done
+#9 naming to docker.io/library/sentra:0.1.2 0.0s done
+#9 unpacking to docker.io/library/sentra:0.1.2
+#9 unpacking to docker.io/library/sentra:0.1.2 0.9s done
+#9 DONE 3.1s
