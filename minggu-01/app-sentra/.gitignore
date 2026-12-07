@@ -4,3 +4,4 @@ __pycache__/
 .env
 *.logringkasan-log.txt
 .env
+laporan-test.xml
