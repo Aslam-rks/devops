@@ -24,10 +24,12 @@ lint_code() {
   python3 -m py_compile src/app.py || return 1
 }
 test_unit() {
+  rm -f laporan-test.xml  # jangan sampai laporan lama ikut terunggah
   [[ -d .venv ]] || python3 -m venv .venv || return 1
   .venv/bin/pip install -q -r requirements.txt \
     -r requirements-dev.txt || return 1
-  .venv/bin/python -m pytest -q tests || return 1
+  .venv/bin/python -m pytest -q --junitxml=laporan-test.xml tests \
+    || return 1
 }
 build_image() {
   docker build -q -t "$IMAGE:$TAG" . >/dev/null || return 1
