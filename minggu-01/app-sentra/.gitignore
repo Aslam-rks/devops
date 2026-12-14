@@ -5,3 +5,6 @@ __pycache__/
 *.logringkasan-log.txt
 .env
 laporan-test.xml
+htmlcov/
+.coverage
+coverage.xml
